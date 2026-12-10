@@ -1,6 +1,0 @@
-node_modules/
-output/frames/
-output/tmp/
-.DS_Store
-*.log
-dist/
